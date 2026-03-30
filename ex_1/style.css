@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px 32px;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Formulário */
+.formulario {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #555;
+}
+
+input {
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color .15s;
+}
+
+input:focus {
+  border-color: #2c3e50;
+}
+
+button[type="submit"] {
+  margin-top: 6px;
+  padding: 10px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+button[type="submit"]:hover {
+  background: #3d566e;
+}
+
+.erro {
+  font-size: 13px;
+  color: #e74c3c;
+  min-height: 18px;
+}
+
+/* Métricas */
+.metricas {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+}
+
+.metricas-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.metrica-card {
+  flex: 1;
+  min-width: 150px;
+  background: #f0f4f8;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metrica-label {
+  font-size: 12px;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.metrica-valor {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Lista de produtos */
+.lista {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+}
+
+#grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.vazio {
+  color: #aaa;
+  font-size: 14px;
+  grid-column: 1 / -1;
+}
+
+/* Card de produto */
+.card-produto {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #fafafa;
+}
+
+.card-categoria {
+  font-size: 11px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-nome {
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.card-preco {
+  font-size: 20px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.btn-remover {
+  margin-top: 8px;
+  padding: 6px;
+  background: transparent;
+  border: 1px solid #e74c3c;
+  border-radius: 5px;
+  color: #e74c3c;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+
+.btn-remover:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .metricas-grid {
+    flex-direction: column;
+  }
+}
